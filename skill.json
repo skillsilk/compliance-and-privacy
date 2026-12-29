@@ -1,13 +1,13 @@
 {
   "$schema": "https://skillsilk.com/schemas/v1/skill.schema.json",
   "schemaVersion": "1",
-  "name": "skill-silk/compliance-and-privacy",
+  "name": "skillsilk/compliance-and-privacy",
   "version": "1.0.0",
   "title": "Compliance & Privacy (GDPR/PECR)",
   "visibility": "public",
   "description": "GDPR, UK-GDPR, ePrivacy/PECR, Google Consent Mode v2, Global Privacy Control (Sec-GPC), declarative script/iframe gating, multi-domain cookie & storage purging, PCI DSS SAQ-A tokenized billing, and audit logging standards. Use when handling personal data, cookies, analytics, emails, or payments.",
   "license": "MIT",
-  "repository": "https://github.com/skill-silk/compliance-and-privacy",
+  "repository": "https://github.com/skillsilk/compliance-and-privacy",
   "keywords": [
     "gdpr",
     "uk-gdpr",

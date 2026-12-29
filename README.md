@@ -1,4 +1,4 @@
-# Compliance & Privacy (GDPR/PECR) (`skill-silk/compliance-and-privacy`)
+# Compliance & Privacy (GDPR/PECR) (`skillsilk/compliance-and-privacy`)
 
 > **Visibility:** Public Skill Silk package (`"visibility": "public"`) · License: MIT
 
@@ -15,11 +15,11 @@ GDPR, UK-GDPR, ePrivacy/PECR, Google Consent Mode v2, Global Privacy Control (Se
 Install directly from Skill Silk:
 
 ```bash
-silk add skill-silk/compliance-and-privacy
+silk add skillsilk/compliance-and-privacy
 ```
 
 ## Publishing / Syncing
 
-1. Push this repository to a **public** GitHub repository at `https://github.com/skill-silk/compliance-and-privacy`.
+1. Push this repository to a **public** GitHub repository at `https://github.com/skillsilk/compliance-and-privacy`.
 2. In your Skill Silk dashboard, link the repository with `skillPath: "."`.
 3. Trigger **Sync Now** or push/release to publish immutable public archives.
