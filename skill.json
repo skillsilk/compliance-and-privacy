@@ -25,7 +25,8 @@
   "entrypoint": "SKILL.md",
   "files": [
     "SKILL.md",
-    "references"
+    "references",
+    "assets"
   ],
   "agents": {
     "claude": {
@@ -49,5 +50,25 @@
     "agents": {
       "supported": true
     }
+  },
+  "triggers": {
+    "globs": [
+      "**/privacy*",
+      "**/consent*",
+      "**/cookies*",
+      "**/gdpr*",
+      "**/terms*"
+    ],
+    "keywords": [
+      "gdpr",
+      "uk-gdpr",
+      "pecr",
+      "privacy",
+      "cookies",
+      "consent",
+      "unsubscribe",
+      "export",
+      "erasure"
+    ]
   }
 }
