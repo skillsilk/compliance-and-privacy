@@ -4,9 +4,9 @@
   "name": "willitscale/compliance-and-privacy",
   "version": "1.0.0",
   "title": "Compliance & Privacy (GDPR/PECR)",
-  "visibility": "private",
+  "visibility": "public",
   "description": "GDPR, UK-GDPR, ePrivacy/PECR, Google Consent Mode v2, Global Privacy Control (Sec-GPC), declarative script/iframe gating, multi-domain cookie & storage purging, PCI DSS SAQ-A tokenized billing, and audit logging standards. Use when handling personal data, cookies, analytics, emails, or payments.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "repository": "https://github.com/willitscale/compliance-and-privacy",
   "keywords": [
     "gdpr",
